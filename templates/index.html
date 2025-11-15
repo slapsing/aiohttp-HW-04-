@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>тест</title>
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml"/>
+    <link rel="stylesheet" href="/static/app.css?v=4"/>
+</head>
+<body>
+<h1>WebSocket тест</h1>
+
+<div class="row">
+    <span id="dot" class="status" title="статус"></span>
+    <span id="status" class="muted">отключено</span>
+</div>
+
+<div id="dash" class="dash">
+    <div class="card">
+        <div class="k">Клиенты</div>
+        <div class="v" id="m_clients">0</div>
+    </div>
+    <div class="card">
+        <div class="k">Всего HTTP</div>
+        <div class="v" id="m_http">0</div>
+    </div>
+    <div class="card">
+        <div class="k">2xx / 4xx / 5xx</div>
+        <div class="v" id="m_codes">0 / 0 / 0</div>
+    </div>
+    <div class="card">
+        <div class="k">Новостей создано</div>
+        <div class="v" id="m_news">0</div>
+    </div>
+    <div class="card">
+        <div class="k">В памяти</div>
+        <div class="v" id="m_inmem">0</div>
+    </div>
+    <div class="card">
+        <div class="k">Аптайм</div>
+        <div class="v" id="m_uptime">0s</div>
+    </div>
+</div>
+
+<h2>Создать новость</h2>
+<div class="form">
+    <input id="titleInput" class="input" type="text" placeholder="Заголовок" maxlength="200"/>
+    <textarea id="textInput" class="textarea" rows="4" placeholder="Текст новости (до 4000 символов)"
+              maxlength="4000"></textarea>
+    <div class="row">
+        <button id="btnSend">Отправить</button>
+        <span id="sendStatus" class="muted"></span>
+    </div>
+</div>
+
+<h2>Лента новостей</h2>
+<ul id="feed"></ul>
+
+<h3>Логи</h3>
+<ul id="log"></ul>
+
+<script src="/static/app.js?v=4"></script>
+</body>
+</html>

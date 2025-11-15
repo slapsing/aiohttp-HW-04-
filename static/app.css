@@ -1,0 +1,123 @@
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.status {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #999;
+  display: inline-block;
+}
+
+.status.ok {
+  background: #10b981;
+}
+
+.status.err {
+  background: #ef4444;
+}
+
+button {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f8f8f8;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.muted {
+  color: #666;
+  font-size: 12px;
+}
+
+.form {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 18px;
+}
+
+.input, .textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  outline: none;
+}
+
+.input:focus, .textarea:focus {
+  border-color: #bbb;
+}
+
+#feed, #log {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+}
+
+#feed li, #log li {
+  padding: 10px 12px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .03);
+}
+
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.dash {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(120px, 1fr));
+  gap: 10px;
+  margin: 16px 0 20px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 10px 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .03);
+}
+
+.k {
+  font-size: 12px;
+  color: #666;
+}
+
+.v {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .dash {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
